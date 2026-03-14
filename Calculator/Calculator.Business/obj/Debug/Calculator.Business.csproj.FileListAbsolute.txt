@@ -1,0 +1,6 @@
+D:\NikitaCollege\C#\Calculator\Calculator.Business\bin\Debug\Calculator.Business.dll
+D:\NikitaCollege\C#\Calculator\Calculator.Business\bin\Debug\Calculator.Business.pdb
+D:\NikitaCollege\C#\Calculator\Calculator.Business\obj\Debug\Calculator.Business.csproj.AssemblyReference.cache
+D:\NikitaCollege\C#\Calculator\Calculator.Business\obj\Debug\Calculator.Business.csproj.CoreCompileInputs.cache
+D:\NikitaCollege\C#\Calculator\Calculator.Business\obj\Debug\Calculator.Business.dll
+D:\NikitaCollege\C#\Calculator\Calculator.Business\obj\Debug\Calculator.Business.pdb

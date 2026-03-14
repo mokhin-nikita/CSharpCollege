@@ -1,0 +1,13 @@
+D:\NikitaCollege\C#\Calculator\Calculator\bin\Debug\Calculator.exe.config
+D:\NikitaCollege\C#\Calculator\Calculator\bin\Debug\Calculator.exe
+D:\NikitaCollege\C#\Calculator\Calculator\bin\Debug\Calculator.pdb
+D:\NikitaCollege\C#\Calculator\Calculator\obj\Debug\Calculator.csproj.AssemblyReference.cache
+D:\NikitaCollege\C#\Calculator\Calculator\obj\Debug\Calculator.Properties.Resources.resources
+D:\NikitaCollege\C#\Calculator\Calculator\obj\Debug\Calculator.csproj.GenerateResource.cache
+D:\NikitaCollege\C#\Calculator\Calculator\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+D:\NikitaCollege\C#\Calculator\Calculator\obj\Debug\Calculator.exe
+D:\NikitaCollege\C#\Calculator\Calculator\obj\Debug\Calculator.pdb
+D:\NikitaCollege\C#\Calculator\Calculator\bin\Debug\Calculator.Business.dll
+D:\NikitaCollege\C#\Calculator\Calculator\bin\Debug\Calculator.Business.pdb
+D:\NikitaCollege\C#\Calculator\Calculator\obj\Debug\Calculator.CalculatorForm.resources
+D:\NikitaCollege\C#\Calculator\Calculator\obj\Debug\Calculator.csproj.Up2Date
